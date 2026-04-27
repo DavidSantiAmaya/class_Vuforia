@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<QCARConfig>
+  <Tracking>
+    <ImageTarget name="img_1578" size="1.000000 1.365031" />
+    <ImageTarget name="img_1577" size="1.000000 1.425150" />
+    <ImageTarget name="img_1576" size="1.000000 1.593904" />
+  </Tracking>
+</QCARConfig>

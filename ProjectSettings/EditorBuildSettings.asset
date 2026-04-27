@@ -1,0 +1,28 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!1045 &1
+EditorBuildSettings:
+  m_ObjectHideFlags: 0
+  serializedVersion: 2
+  m_Scenes:
+  - enabled: 1
+    path: Assets/Inicio/Inicio.unity
+    guid: 72c65266891084040b29ab87955e9a83
+  - enabled: 1
+    path: Assets/Target/Terget.unity
+    guid: 82b66ff2a0eb3bf4fa397df1ce648a04
+  - enabled: 1
+    path: Assets/MultiTarget/MultiTarget.unity
+    guid: 99c9720ab356a0642a771bea13969a05
+  - enabled: 1
+    path: Assets/Ground Plane Stage/Planer Finder.unity
+    guid: 9b4230dc615418a45b796bc311c17511
+  - enabled: 1
+    path: Assets/JoysTick/JoysTick.unity
+    guid: 00da40f29f099704fa9b32d019c8fe1e
+  m_configObjects:
+    UnityEditor.XR.ARCore.ARCoreSettings: {fileID: 11400000, guid: fc7548d8585b3214a901e9e9531ac607, type: 2}
+    com.unity.input.settings.actions: {fileID: -944628639613478452, guid: 052faaac586de48259a63d0c4782560b, type: 3}
+    com.unity.xr.arfoundation.simulation_settings: {fileID: 11400000, guid: 021898c6793721f4782c44c583bf3958, type: 2}
+    com.unity.xr.management.loader_settings: {fileID: 11400000, guid: d51223b1ee08da24ab39b537134c5c35, type: 2}
+  m_UseUCBPForAssetBundles: 0
